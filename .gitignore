@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+sr_memory.json
+.env
+.venv/
+venv/
